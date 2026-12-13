@@ -787,6 +787,16 @@ section {
         overflow-wrap: anywhere;
     }
 
+    .service-cards .card-info {
+        width: 145px;
+        font-size: 13px;
+        padding: 8px !;
+        bottom: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+        line-height: 1.5;
+        z-index: 20;
+    }
 }
 /* CONTACT - MINIMAL MOBILE DESIGN */
 
