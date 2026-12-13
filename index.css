@@ -616,7 +616,7 @@ section {
         align-self: stretch;
         border:none;
         box-shadow: inset 2px 2px 4px #eeded0,
-        inset -2px -2px 5px #ffffff;
+        inset -2px -2px 5px #eeded0;
     }
     .about-text {
         width: 100%;
