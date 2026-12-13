@@ -63,6 +63,16 @@ body{
     color: black;
     font-size: 25px;
 }
+.addCart{
+    background-color: pink;
+    border: 1px solid rgba(241, 96, 43, 0.514);
+    border-radius: 20px;
+    padding: 10px 30px 10px 30px;
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+
+}
 .about-section{
     min-height: 90vh;
     padding-bottom: 20px;
@@ -393,7 +403,7 @@ body{
      width: 1000px;
     height: auto;
     max-width: none;
-    top:-20px;
+    top:60px;
     right: 0px;
     z-index: 2;
     pointer-events: none;
